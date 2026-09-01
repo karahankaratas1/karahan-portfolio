@@ -46,6 +46,19 @@ const screenImages = [
   'screen-share-activity.png',
 ]
 
+const shareableMedia = [
+  { image: 'share-bikejoring.jpg', enAlt: 'Bikejoring activity recap over a forest trail photo with a dog', trAlt: 'Orman yolunda bir köpekle bisiklet aktivitesi paylaşım özeti' },
+  { image: 'share-golden-walk.jpg', enAlt: 'Golden retriever walk recap with distance, duration, and pawsteps', trAlt: 'Mesafe, süre ve pati adımlarını gösteren golden retriever yürüyüş özeti' },
+  { image: 'share-evening-walk.jpg', enAlt: 'Evening dog walk distance card photographed from the owner perspective', trAlt: 'Sahibin bakış açısından çekilmiş akşam yürüyüşü mesafe kartı' },
+  { image: 'share-autumn-walk.jpg', enAlt: 'Autumn dog walk recap with activity data arranged around the dog', trAlt: 'Aktivite verilerinin köpeğin çevresine yerleştirildiği sonbahar yürüyüşü özeti' },
+]
+
+const campaignStoryMedia = [
+  { image: 'campaign-exercise-happier.jpg', enAlt: 'pawtrck campaign visual about exercise making dogs happier', trAlt: 'Egzersizin köpekleri daha mutlu etmesini anlatan pawtrck kampanya görseli' },
+  { image: 'campaign-exercise-different.jpg', enAlt: 'pawtrck campaign visual about different exercise needs for every dog', trAlt: 'Her köpeğin farklı egzersiz ihtiyacını anlatan pawtrck kampanya görseli' },
+  { image: 'campaign-pawtrck-difference.jpg', enAlt: 'pawtrck campaign closing visual with a dog in front of a mountain landscape', trAlt: 'Dağ manzarası önündeki köpekle pawtrck kampanya kapanış görseli' },
+]
+
 const productScreenCopy: Record<Locale, Omit<ScreenCard, 'image'>[]> = {
   en: [
   {
@@ -179,7 +192,7 @@ const ui = {
     heroEyebrow: 'Product Designer · Mobile UX · Engineering & QA', heroTitle: 'I designed, built, and shipped pawtrck.', heroLede: 'A live iOS product shaped through research, product strategy, mobile UX, rigorous QA, and AI-assisted implementation.', viewCase: 'View case study', appStore: 'App Store', website: 'pawtrck website',
     stats: [['Live', 'on the App Store'], ['1.1.0', 'post-launch release'], ['5', 'core care areas'], ['Plus', 'live subscription']],
     caseEyebrow: 'Featured Product Experience', caseTitle: 'pawtrck - an iOS dog care companion', caseIntro: 'A shipped product case study spanning strategy, mobile UX/UI, subscriptions, App Review readiness, launch, and post-release improvement.', role: 'Role', roleTitle: 'Independent Product Designer & Product Builder', roleBody: 'I led product decisions, experience design, QA, subscription setup, reviewer-facing details, and the path from early concept to a shipped iOS product.', value: 'Product Value', valueTitle: 'Everything your dog needs, organized in one place.', valueBody: 'pawtrck brings diet, activity, health, training, medication reminders, vet visits, and exportable records into one owner-friendly system.', scope: 'Launch Scope', scopeItems: ['Live iOS app with App Store metadata and release notes', 'pawtrck Plus subscription, trial, legal links, and purchase recovery', 'Post-launch 1.1.0 update for reminders and symptom icon consistency'],
-    screensEyebrow: 'Real Product Screens', screensTitle: 'Core workflows from the shipped app', screensIntro: 'Actual screens from the live product, grouped around the owner workflows they support.',
+    screensEyebrow: 'Real Product Screens', screensTitle: 'Core workflows from the shipped app', screensIntro: 'Actual screens from the live product, grouped around the owner workflows they support.', shareablesEyebrow: 'Beyond the interface', shareablesTitle: 'Care moments made to share.', shareablesBody: 'Activity recaps turn walks, runs, and rides into visual stories owners can keep or share. Campaign visuals carry the same product voice into a more emotional, dog-first setting.', shareablesCampaign: 'Campaign story',
     processEyebrow: 'Process', processTitle: 'How I moved from product idea to launch', processIntro: 'Beyond interface design, the work covered product definition, implementation coordination, edge-case testing, subscriptions, and App Review feedback.',
     walkthroughEyebrow: 'Product Tour', walkthroughTitle: 'Explore the live app', walkthroughBody: 'A direct walkthrough of the shipped iOS experience, its navigation, and core care flows.', walkthroughNote: 'Recorded in the live iOS app', marketingEyebrow: 'Campaign Creative', marketingTitle: 'Short-form films for product marketing', marketingBody: 'Two brand-led videos created for social media and launch communications, each presenting pawtrck through a different campaign edit.', marketingNote: 'Two campaign films · 22 sec + 19 sec', campaignOne: 'Launch film', campaignTwo: 'Social campaign edit',
     validationEyebrow: 'Release Validation', validationTitle: 'Release proof across public and operational records', validationBody: 'The public App Store listing verifies the live product. App Store Connect and TestFlight document review completion, release state, and iterative beta builds.', openListing: 'Open App Store listing', viewPdf: 'View vet export PDF',
@@ -195,7 +208,7 @@ const ui = {
     heroEyebrow: 'Ürün Tasarımcısı · Mobil UX · Mühendislik ve QA', heroTitle: "pawtrck'i tasarladım, geliştirdim ve yayınladım.", heroLede: 'Araştırma, ürün stratejisi, mobil UX, titiz QA ve yapay zeka destekli uygulama süreçleriyle şekillenen canlı bir iOS ürünü.', viewCase: 'Vaka çalışmasını incele', appStore: 'App Store', website: 'pawtrck web sitesi',
     stats: [['Yayında', "App Store'da"], ['1.1.0', 'yayın sonrası sürüm'], ['5', 'temel bakım alanı'], ['Plus', 'canlı abonelik']],
     caseEyebrow: 'Öne Çıkan Ürün Deneyimi', caseTitle: 'pawtrck - iOS köpek bakım asistanı', caseIntro: 'Strateji, mobil UX/UI, abonelikler, App Review hazırlığı, yayın ve yayın sonrası geliştirmeyi kapsayan gerçek bir ürün vaka çalışması.', role: 'Rol', roleTitle: 'Bağımsız Ürün Tasarımcısı ve Ürün Geliştirici', roleBody: 'Ürün kararlarını, deneyim tasarımını, QA sürecini, abonelik kurulumunu, inceleme detaylarını ve erken fikirden yayınlanmış iOS ürününe uzanan yolu yönettim.', value: 'Ürün Değeri', valueTitle: 'Köpeğinizin ihtiyaç duyduğu her şey tek yerde.', valueBody: 'pawtrck; beslenme, aktivite, sağlık, eğitim, ilaç hatırlatmaları, veteriner ziyaretleri ve dışa aktarılabilir kayıtları sahip odaklı tek bir sistemde buluşturuyor.', scope: 'Yayın Kapsamı', scopeItems: ['App Store bilgileri ve sürüm notlarıyla canlı iOS uygulaması', 'pawtrck Plus aboneliği, deneme süreci, yasal bağlantılar ve satın alımı geri yükleme', 'Hatırlatıcılar ve semptom ikon tutarlılığı için yayın sonrası 1.1.0 güncellemesi'],
-    screensEyebrow: 'Gerçek Ürün Ekranları', screensTitle: 'Yayınlanmış uygulamanın temel akışları', screensIntro: 'Canlı üründen alınan gerçek ekranlar, destekledikleri sahip iş akışlarına göre gruplandırıldı.',
+    screensEyebrow: 'Gerçek Ürün Ekranları', screensTitle: 'Yayınlanmış uygulamanın temel akışları', screensIntro: 'Canlı üründen alınan gerçek ekranlar, destekledikleri sahip iş akışlarına göre gruplandırıldı.', shareablesEyebrow: 'Arayüzün ötesinde', shareablesTitle: 'Paylaşılmaya değer bakım anları.', shareablesBody: 'Aktivite özetleri yürüyüş, koşu ve bisiklet deneyimlerini sahiplerin saklayabileceği veya paylaşabileceği görsel hikayelere dönüştürüyor. Kampanya görselleri aynı ürün dilini daha duygusal ve köpek odaklı bir dünyaya taşıyor.', shareablesCampaign: 'Kampanya hikayesi',
     processEyebrow: 'Süreç', processTitle: 'Ürün fikrinden yayına nasıl ilerledim', processIntro: 'Arayüz tasarımının ötesinde çalışma; ürün tanımı, uygulama koordinasyonu, uç durum testleri, abonelikler ve App Review geri bildirimlerini kapsadı.',
     walkthroughEyebrow: 'Ürün Turu', walkthroughTitle: 'Canlı uygulamayı keşfedin', walkthroughBody: "Yayınlanmış iOS deneyiminde, navigasyonda ve temel bakım akışlarında doğrudan bir gezinti.", walkthroughNote: 'Canlı iOS uygulamasında kaydedildi', marketingEyebrow: 'Kampanya İçeriği', marketingTitle: 'Ürün pazarlaması için kısa filmler', marketingBody: "pawtrck'i sosyal medya ve yayın iletişimlerinde iki farklı kampanya kurgusuyla tanıtan, marka odaklı kısa videolar.", marketingNote: 'İki kampanya filmi · 22 sn + 19 sn', campaignOne: 'Yayın filmi', campaignTwo: 'Sosyal medya kurgusu',
     validationEyebrow: 'Yayın Doğrulaması', validationTitle: 'Herkese açık ve operasyonel kayıtlarla yayın kanıtı', validationBody: "App Store sayfası canlı ürünü herkese açık biçimde doğruluyor. App Store Connect ve TestFlight ise inceleme, dağıtım ve yinelenen beta build sürecini belgeliyor.", openListing: 'App Store sayfasını aç', viewPdf: 'Veteriner PDF çıktısını görüntüle',
@@ -370,6 +383,35 @@ function App() {
           </div>
           <div className="screens-grid">
             {productScreens.map((card) => <ScreenCard key={card.title} card={card} />)}
+          </div>
+        </section>
+
+        <section className="shareables-section section-pad" aria-labelledby="shareables-title">
+          <div className="shareables-heading">
+            <div>
+              <p className="eyebrow">{t.shareablesEyebrow}</p>
+              <h2 id="shareables-title">{t.shareablesTitle}</h2>
+            </div>
+            <p>{t.shareablesBody}</p>
+          </div>
+
+          <div className="activity-gallery" aria-label={t.shareablesTitle}>
+            {shareableMedia.map((item) => (
+              <figure className="shareable-frame" key={item.image}>
+                <img src={asset(item.image)} alt={locale === 'tr' ? item.trAlt : item.enAlt} loading="lazy" decoding="async" />
+              </figure>
+            ))}
+          </div>
+
+          <div className="campaign-story">
+            <p className="shareables-label">{t.shareablesCampaign}</p>
+            <div className="campaign-gallery">
+              {campaignStoryMedia.map((item) => (
+                <figure className="shareable-frame" key={item.image}>
+                  <img src={asset(item.image)} alt={locale === 'tr' ? item.trAlt : item.enAlt} loading="lazy" decoding="async" />
+                </figure>
+              ))}
+            </div>
           </div>
         </section>
 

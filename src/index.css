@@ -1,9 +1,9 @@
 :root {
-  --bg: #f4f1ea;
-  --blue: #14645f;
-  --ink: #17322f;
-  --line: #d8ddd8;
-  --muted: #626b68;
+  --bg: #f7f9fc;
+  --blue: #3156ff;
+  --ink: #101521;
+  --line: #cbd4df;
+  --muted: #606b7b;
   --shadow: 0 34px 100px rgba(24, 35, 80, 0.14);
   --soft-shadow: 0 18px 42px rgba(20, 30, 78, 0.08);
   color: var(--ink);

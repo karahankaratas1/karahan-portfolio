@@ -51,11 +51,11 @@ function Study({ t, recipe = false }: Props & { recipe?: boolean }) {
           <p>
             {recipe
               ? t(
-                  'For someone learning to cook, finding a recipe is only half the job. I designed ReadyRecipes to connect recipes with nearby stores that could supply the ingredients.',
-                  'Yemek yapmaya yeni başlayan biri için tarif bulmak işin yarısı. ReadyRecipes’te tarifleri, malzemelerin alınabileceği yakın marketlerle bir araya getirdim.',
+                  'I designed ReadyRecipes for people learning to cook. After choosing a recipe, they can find nearby stores that sell the ingredients.',
+                  'ReadyRecipes’i yemek yapmayı yeni öğrenenler için tasarladım. Tarif seçtikten sonra malzemeleri alabilecekleri yakın marketleri görebiliyorlar.',
                 )
               : t(
-                  'I designed PHAID for people looking for free healthcare and for people who want to help. The home screen offers separate paths to find care, volunteer or donate.',
+                  'I designed PHAID to help people find free healthcare or contribute their time or money. The home screen offers separate paths to find care, volunteer or donate.',
                   'PHAID’i ücretsiz sağlık desteği arayanlarla katkıda bulunmak isteyenler için tasarladım. Ana sayfada destek arama, gönüllülük ve bağış için ayrı yollar oluşturdum.',
                 )}
           </p>
@@ -67,8 +67,8 @@ function Study({ t, recipe = false }: Props & { recipe?: boolean }) {
           <p>
             {recipe
               ? t(
-                  'I put recent orders on the home screen, so someone making the same meal again could skip the search. Payment and address settings stayed in the menu.',
-                  'Aynı yemeği tekrar yapmak isteyen birinin tarifi yeniden aramaması için son siparişleri ana sayfaya aldım. Ödeme ve adres ayarlarını menüde tuttum.',
+                  'I put recent orders on the home screen to make it easy to reorder ingredients for a favorite meal. I kept payment and address settings in the menu.',
+                  'Sevdiğin bir yemeğin malzemelerini kolayca yeniden sipariş edebilmen için son siparişleri ana ekrana aldım. Ödeme ve adres ayarlarını menüde tuttum.',
                 )
               : t(
                   'The support screen pairs search and filters with short service descriptions. Someone who doesn’t know what to search for can still browse the options.',
@@ -119,11 +119,11 @@ function Study({ t, recipe = false }: Props & { recipe?: boolean }) {
             {recipe
               ? t(
                   'Early prototype with sample text.',
-                  'Taslak metinli ilk prototip.',
+                  'İlk prototipte örnek metinler kullanıldı.',
                 )
               : t(
                   'The figures shown are sample data.',
-                  'Ekrandaki sayılar örnek veridir.',
+                  'Bu konseptteki sayılar temsilidir.',
                 )}
           </small>
         </div>

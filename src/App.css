@@ -65,16 +65,10 @@ header {
   font-size: 18px;
   gap: 12px;
 }
-.mark {
-  width: 34px;
-  height: 34px;
-  background: var(--ink);
-  border-radius: 10px;
-  color: white;
-  display: grid;
-  place-items: center;
-  letter-spacing: -0.09em;
-  font-size: 16px;
+.brand .mark {
+  width: 40px;
+  height: 40px;
+  flex: none;
 }
 nav {
   gap: 30px;
@@ -431,6 +425,23 @@ footer {
     gap: 18px;
   }
 }
+@media (min-width: 731px) {
+  .intro h1:lang(tr) {
+    font-size: min(5.05vw, 76px);
+  }
+}
+@media (min-width: 731px) and (max-width: 910px) {
+  header {
+    gap: 12px;
+  }
+  .brand {
+    font-size: 16px;
+    gap: 8px;
+  }
+  nav {
+    font-size: 13px;
+  }
+}
 @media (max-width: 730px) {
   header {
     padding: 16px 0;
@@ -688,7 +699,12 @@ img {
 }
 @media (max-width: 365px) {
   .brand .mark {
-    display: none;
+    width: 30px;
+    height: 30px;
+  }
+  .brand {
+    font-size: 14px;
+    gap: 6px;
   }
   nav a:last-of-type {
     display: block;

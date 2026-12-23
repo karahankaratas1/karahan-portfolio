@@ -33,16 +33,19 @@ function Home({ t }: Props) {
             )}
           </div>
           <h1>
-            {t('Hi, I’m Karahan.', 'Merhaba, ben Karahan.')}
+            {t('Hi, I’m Karahan.', 'Ben Karahan.')}
             <br />
             <em>
-              {t('I design mobile apps.', 'Mobil uygulama tasarlıyorum.')}
+              {t(
+                'I design and ship mobile apps.',
+                'Mobil uygulamalar tasarlayıp yayımlıyorum.',
+              )}
             </em>
           </h1>
           <p>
             {t(
-              'I took pawtrck from an idea to the App Store in four months. Today, dog owners can use it to log meals, track walks and manage medication.',
-              'Köpek sahiplerinin yürüyüşleri, öğünleri ve ilaçları tek yerden takip edebildiği pawtrck’i tasarladım. İlk fikirden dört ay sonra uygulamayı App Store’da yayımladım.',
+              'I designed and launched pawtrck, an iPhone app for dog owners, in four months. I’m also working on an indie game in Godot.',
+              'Köpek sahipleri için geliştirdiğim pawtrck’i dört ayda App Store’a taşıdım. Şu sıralar Godot’ta bağımsız bir oyun üzerinde çalışıyorum.',
             )}
           </p>
           <div className="actions">
@@ -98,14 +101,14 @@ function Home({ t }: Props) {
         <div>
           <p>
             {t(
-              'I studied astronautical engineering and worked in quality assurance. When something goes wrong in a prototype, my first instinct is still to find the steps that make it happen again.',
-              'Uzay mühendisliği okudum, kalite güvence alanında çalıştım. Bugün de bir prototipte sorun gördüğümde ilk işim, hangi adımlarla aynı hatayı tekrar alabileceğimi bulmak.',
+              'I studied astronautical engineering and worked in quality assurance. Investigating measurement errors taught me to retrace the steps that led to a problem. That’s still where I start when a prototype behaves unexpectedly.',
+              'Uzay mühendisliği okudum. Kalite güvence mühendisi olarak çalışırken ölçüm hatalarının kaynağını araştırıyordum. Bugün bir prototipte sorun gördüğümde de önce hataya yol açan adımları buluyorum.',
             )}
           </p>
           <p>
             {t(
-              'I design flows in Figma, use AI tools to generate code and test the results on real devices. I’m based in Bolu and open to remote product design roles.',
-              'Figma’da kullanıcı akışlarını tasarlıyor, yapay zekâ araçlarıyla kod üretiyor ve sonuçları gerçek cihazlarda test ediyorum. Bolu’da yaşıyorum ve uzaktan ürün tasarımı rollerine açığım.',
+              'I map out user flows in Figma and use AI tools to generate code. I test the app on real devices and refine the design as I go. I’m based in Bolu, Türkiye, and open to remote product design roles.',
+              'Kullanıcı akışlarını Figma’da tasarlıyor, yapay zekâ araçlarıyla kod üretiyor ve uygulamayı gerçek cihazlarda test ediyorum. Bolu’da yaşıyorum. Uzaktan çalışabileceğim bir ürün tasarımcısı pozisyonu arıyorum.',
             )}
           </p>
         </div>
@@ -123,14 +126,14 @@ function Pawtrck({ t }: Props) {
       <div className="kicker">pawtrck · iOS</div>
       <h1>
         {t(
-          'Dog care, one routine at a time.',
-          'Köpek bakımını kolaylaştıran rutinler.',
+          'Walks, meals and health records in one place.',
+          'Yürüyüşler, öğünler ve sağlık kayıtları bir arada.',
         )}
       </h1>
       <p className="lead">
         {t(
-          'A walk starts outdoors, a meal gets logged in the kitchen and a health record matters most at the vet. I designed pawtrck around those moments. I chose the features, designed the interface and tested each release with AI tools handling the code.',
-          'Sokakta yürüyüş başlatmak, mutfakta öğün kaydetmek, veterinerde sağlık geçmişini göstermek. pawtrck’i bu günlük ihtiyaçlara göre tasarladım. Özellikleri belirledim, arayüzü tasarladım ve her sürümü test ettim. Kodu yapay zekâ araçlarıyla oluşturdum.',
+          'I put shortcuts for starting a walk and logging a meal on the home screen. For less frequent tasks, like preparing for a vet visit, I brought the records together in one place. I chose the features, designed the interface and tested each release. I used AI tools to generate the code.',
+          'Yürüyüş başlatma ve öğün kaydetme gibi sık yapılan işler için ana ekrana kısayollar ekledim. Veteriner ziyaretlerinde ihtiyaç duyulan kayıtları tek yerde topladım. Özellikleri belirledim, arayüzü tasarladım ve her sürümü test ettim. Kodu yapay zekâ araçlarıyla oluşturdum.',
         )}
       </p>
       <div className="actions">
@@ -152,12 +155,12 @@ function Pawtrck({ t }: Props) {
       </div>
       <div className="numbers">
         <div>
-          <strong>4</strong>
-          {t('Months to launch', 'Ayda yayına çıktı')}
+          <strong>{t('4', '4 ay')}</strong>
+          {t('Months to launch', 'Fikirden ilk sürüme')}
         </div>
         <div>
           <strong>14</strong>
-          {t('External beta testers', 'Harici beta kullanıcısı')}
+          {t('External beta testers', 'Harici beta katılımcısı')}
         </div>
         <div>
           <strong>14</strong>
@@ -165,7 +168,7 @@ function Pawtrck({ t }: Props) {
         </div>
         <div>
           <strong>6</strong>
-          {t('Updates through 1.1.4', 'Güncelleme (1.1.4 dahil)')}
+          {t('Updates through 1.1.4', 'Güncelleme (1.1.4 dâhil)')}
         </div>
       </div>
       <div className="story">
@@ -190,8 +193,8 @@ function Pawtrck({ t }: Props) {
           <h2>{t('One hand on the leash', 'Bir elde tasma')}</h2>
           <p>
             {t(
-              'On a walk, checking the distance shouldn’t mean unlocking a phone and finding the app again. I kept the session controls in the app and added a Live Activity in version 1.1.0.',
-              'Bir elde tasma varken yürüdüğün mesafeye bakmak için telefonun kilidini açıp uygulamayı bulmak zahmetli. Kontrolleri uygulamada tuttum ve 1.1.0 sürümünde bir Canlı Etkinlik ekledim.',
+              'On a walk, checking the distance shouldn’t mean unlocking a phone and finding the app again. In version 1.1.0, I added a Live Activity for walk tracking.',
+              'Bir elinde tasma varken ne kadar yürüdüğünü görmek için telefonun kilidini açıp uygulamayı bulmak zor. 1.1.0 sürümünde yürüyüş takibine Canlı Etkinlik desteği ekledim.',
             )}
           </p>
           <p>
@@ -232,8 +235,8 @@ function Pawtrck({ t }: Props) {
           </p>
           <p>
             {t(
-              'A PDF export lets the owner share a summary without handing over their phone.',
-              'Köpek sahibi, telefonunu başkasına vermeden kayıtların özetini PDF olarak paylaşabiliyor.',
+              'With pawtrck Plus, owners can send their vet a PDF summary before the appointment.',
+              'pawtrck Plus kullananlar, randevudan önce kayıtların özetini veterinerle PDF olarak paylaşabiliyor.',
             )}
           </p>
           <div className="proof">
@@ -250,8 +253,8 @@ function Pawtrck({ t }: Props) {
         <div>
           <p>
             {t(
-              'The first version went live on June 29, 2026. Over the next six updates I added multi-dog profiles, localized the app for 14 languages and refined how people record meals and symptoms.',
-              'İlk sürüm 29 Haziran 2026’da yayımlandı. Sonraki altı güncellemede çoklu köpek profillerini ekledim, uygulamayı 14 dile uyarladım. Öğün ve belirti kayıtlarını da iyileştirdim.',
+              'The first version went live on June 29, 2026. By version 1.1.4, I’d shipped six updates. I expanded language support to 14 languages, introduced multiple dog profiles for Plus subscribers and made it easier to log meals and symptoms.',
+              'İlk sürüm 29 Haziran 2026’da yayımlandı. 1.1.4 dâhil toplam altı güncelleme yayımladım. Desteklenen dil sayısını 14’e çıkardım, Plus abonelerine birden fazla köpek profili ekleme olanağı sundum ve öğünlerle belirtilerin kaydını kolaylaştırdım.',
             )}
           </p>
           <p>
@@ -262,8 +265,8 @@ function Pawtrck({ t }: Props) {
           </p>
           <p>
             {t(
-              'One small change in version 1.1.3 mattered for adopted dogs. Owners who don’t know a birthday can enter an age range instead of inventing a date.',
-              '1.1.3 sürümünde küçük bir ayrıntıyı değiştirdim. Sahiplendiği köpeğin doğum tarihini bilmeyenler artık tahmini bir tarih yerine yaş aralığı girebiliyor.',
+              'People who adopt a dog may not know its birth date. In version 1.1.3, I gave them the option to enter an age range.',
+              'Sahiplendiğin köpeğin doğum tarihini bilmeyebilirsin. 1.1.3 sürümünde bu durum için yaş aralığı girme seçeneği ekledim.',
             )}
           </p>
           <div className="examples">
@@ -274,8 +277,8 @@ function Pawtrck({ t }: Props) {
                 width={648}
                 height={270}
                 alt={t(
-                  'TestFlight internal builds',
-                  'TestFlight dahili sürümleri',
+                  '14 internal TestFlight builds',
+                  'TestFlight’ta 14 dahili derleme',
                 )}
               />
             </a>
@@ -285,7 +288,10 @@ function Pawtrck({ t }: Props) {
                 src="/assets/evidence-beta-testers.png"
                 width={627}
                 height={282}
-                alt={t('TestFlight beta group', 'TestFlight beta grubu')}
+                alt={t(
+                  'TestFlight group of 14 external testers',
+                  'TestFlight’ta 14 kişilik beta grubu',
+                )}
               />
             </a>
           </div>
@@ -371,7 +377,14 @@ export default function App() {
         }}
       >
         <a className="brand" href="#home" onClick={() => setMenu(false)}>
-          <span className="mark">KK</span>Karahan Karataş
+          <img
+            className="mark"
+            src="/favicon.svg"
+            width="40"
+            height="40"
+            alt=""
+          />
+          Karahan Karataş
         </a>
         <nav aria-label={t('Navigation', 'Gezinme')}>
           <div

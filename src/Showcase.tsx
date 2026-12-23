@@ -91,8 +91,8 @@ export function Showcase({ t }: Props) {
               'Ayrıntıları görmek için bir ekran seç.',
             ),
             t(
-              'A photo turns the route, time and distance into a keepsake.',
-              'Yürüyüşün rotası, süresi ve mesafesi bir fotoğrafla birlikte paylaşılabiliyor.',
+              'Owners can share a photo with the route, duration and distance of a walk or ride.',
+              'Yürüyüşün veya bisiklet turunun rotası, süresi ve mesafesi bir fotoğrafla paylaşılabiliyor.',
             ),
             t(
               'Three posters from the launch campaign.',
@@ -182,8 +182,8 @@ export function Films({ t }: Props) {
       <h2>{t('From app to launch', 'Uygulamadan lansmana')}</h2>
       <p>
         {t(
-          'Explore the iOS app or watch the two short launch films.',
-          'iOS uygulamasının kullanımını ve iki kısa lansman filmini izleyebilirsin.',
+          'See how pawtrck works in the product tour, then watch the two short launch films.',
+          'Önce uygulama turunu, ardından lansman için hazırlanan iki kısa filmi izleyebilirsin.',
         )}
       </p>
       <div>

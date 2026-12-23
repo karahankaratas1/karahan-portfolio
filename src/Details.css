@@ -375,6 +375,14 @@ figcaption span {
   }
 }
 @media (max-width: 370px) {
+  .intro .actions {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .intro .button {
+    padding: 12px;
+    gap: 7px;
+  }
   nav {
     gap: 1px;
   }

@@ -125,7 +125,7 @@ figcaption,
   margin: 12px 0 25px;
 }
 .switcher {
-  background: #eae9e6;
+  background: #e4e5f8;
   padding: 4px;
   border-radius: 30px;
 }
@@ -136,9 +136,8 @@ figcaption,
   border-radius: 24px;
 }
 .switcher [aria-pressed='true'] {
-  background: white;
-  box-shadow: 0 2px 6px #0001;
-  color: #4235b8;
+  background: #4339b9;
+  color: white;
 }
 .shots,
 .films > div {
@@ -151,14 +150,18 @@ figcaption,
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 .shots button {
-  background: #efeeeb;
-  border-radius: 16px;
+  background: #d4d7fa;
+  color: #1d2149;
+  box-shadow: inset 0 0 0 1px #b8beee;
+  border-radius: 21px;
   text-align: left;
-  padding: 10px;
-  align-self: start;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
 }
-.shots button:hover {
-  background: #e4e1fc;
+.shots button:is(:hover, :focus-visible) {
+  background: #bec5fc;
+  box-shadow: inset 0 0 0 1px #858be0;
 }
 .shots img {
   display: block;
@@ -167,6 +170,9 @@ figcaption,
   object-fit: cover;
   object-position: top;
   border-radius: 11px;
+  box-shadow:
+    0 1px 3px #20265b1a,
+    0 4px 12px #20265b0d;
 }
 .group-0 img {
   aspect-ratio: 1/1.4;
@@ -180,10 +186,10 @@ figcaption,
   gap: 2px;
   font-size: 14px;
   font-weight: 600;
-  margin: 12px 4px 3px;
+  margin: 13px 4px 2px;
 }
 .shots b {
-  color: var(--accent);
+  color: #392fa4;
 }
 body:has(dialog[open]) {
   overflow: hidden;
@@ -338,10 +344,12 @@ figcaption span {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .shots button {
-    padding: 6px;
+    padding: 8px;
+    border-radius: 17px;
   }
   .shots span {
     font-size: 12px;
+    margin: 10px 2px 3px;
   }
   .shots,
   .films > div {

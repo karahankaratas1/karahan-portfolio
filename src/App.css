@@ -306,16 +306,6 @@ h3 {
   top: 24%;
   transform: rotate(7deg);
 }
-.game {
-  background: linear-gradient(130deg, #25253d, #222236 60%, #34315c);
-  display: grid;
-  place-items: center;
-  color: #c4c2ff;
-}
-.game svg {
-  width: 68%;
-  height: 80%;
-}
 .about,
 .contact {
   display: grid;

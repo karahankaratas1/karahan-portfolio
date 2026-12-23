@@ -59,6 +59,7 @@ figcaption,
 }
 .featured-note a {
   gap: 12px;
+  white-space: nowrap;
 }
 .featured-note a:first-child {
   margin-right: auto;
@@ -273,6 +274,15 @@ figcaption span {
     font-size: 14px;
   }
 }
+@media (min-width: 731px) and (max-width: 950px) {
+  .featured-note {
+    gap: 14px;
+    font-size: 13px;
+  }
+  .featured-note a {
+    gap: 6px;
+  }
+}
 @media (max-width: 730px) {
   #menu-toggle {
     display: grid;
@@ -323,7 +333,7 @@ figcaption span {
   }
   .featured-note {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: 1fr auto;
     align-items: center;
     justify-content: space-between;
     padding: 15px 0;
@@ -331,8 +341,18 @@ figcaption span {
     font-size: 13px;
   }
   .featured-note a:first-child {
-    grid-column: 1/-1;
-    font-size: 15px;
+    font-size: 13px;
+    white-space: normal;
+    gap: 6px;
+  }
+  .featured-note a:first-child small {
+    display: none;
+  }
+  .featured-note a:nth-child(2) {
+    grid-row: 2;
+  }
+  .featured-note a:nth-child(n + 3) {
+    justify-self: end;
   }
   .story {
     padding: 22px 0;

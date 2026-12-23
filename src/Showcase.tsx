@@ -87,8 +87,8 @@ export function Showcase({ t }: Props) {
         {
           [
             t(
-              'Select a screen to see the details.',
-              'Ayrıntıları görmek için bir ekran seç.',
+              'Select an iOS screenshot to see it in detail.',
+              'Ayrıntıları görmek için iOS ekranlarından birini seç.',
             ),
             t(
               'Owners can share a photo with the route, duration and distance of a walk or ride.',

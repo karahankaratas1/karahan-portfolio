@@ -5,6 +5,8 @@ import { Showcase, Films } from './Showcase'
 import './App.css'
 import './Details.css'
 type Locale = 'en' | 'tr'
+const googlePlay =
+  'https://play.google.com/store/apps/details?id=com.pawtrck.app'
 type Translate = (english: string, turkish: string) => string
 export type Props = { t: Translate }
 function savedLocale(): Locale {
@@ -44,8 +46,8 @@ function Home({ t }: Props) {
           </h1>
           <p>
             {t(
-              'I designed and launched pawtrck, an iPhone app for dog owners, in four months. I’m also working on an indie game in Godot.',
-              'Köpek sahipleri için geliştirdiğim pawtrck’i dört ayda App Store’a taşıdım. Şu sıralar Godot’ta bağımsız bir oyun üzerinde çalışıyorum.',
+              'I designed pawtrck for dog owners and launched it on the App Store in four months. I later released it on Google Play. I’m also working on an indie game in Godot.',
+              'Köpek sahipleri için tasarladığım pawtrck’i dört ayda App Store’a taşıdım. Ardından Android sürümünü Google Play’de yayımladım. Şu sıralar Godot’ta bağımsız bir oyun üzerinde çalışıyorum.',
             )}
           </p>
           <div className="actions">
@@ -63,9 +65,7 @@ function Home({ t }: Props) {
         </div>
         <a className="frame" href="#pawtrck" aria-label="pawtrck">
           <small>pawtrck</small>
-          <span className="platform">
-            iOS · {t('Live on the App Store', 'App Store’da yayında')}
-          </span>
+          <span className="platform">iOS · Android</span>
           <img
             className="phone"
             fetchPriority="high"
@@ -94,6 +94,7 @@ function Home({ t }: Props) {
         </a>
         <a href="#screens">{t('See all eight screens', '8 ekranı incele')} →</a>
         <a href="https://apps.apple.com/app/id6769860025">App Store ↗</a>
+        <a href={googlePlay}>Google Play ↗</a>
       </section>
       <GameStudy t={t} />
       <section className="about" id="about">
@@ -123,7 +124,7 @@ function Pawtrck({ t }: Props) {
       <a className="back" href="#home">
         ← {t('Home', 'Ana sayfa')}
       </a>
-      <div className="kicker">pawtrck · iOS</div>
+      <div className="kicker">pawtrck · iOS · Android</div>
       <h1>
         {t(
           'Walks, meals and health records in one place.',
@@ -139,6 +140,9 @@ function Pawtrck({ t }: Props) {
       <div className="actions">
         <a className="button" href="https://apps.apple.com/app/id6769860025">
           App Store ↗
+        </a>
+        <a className="button" href={googlePlay}>
+          Google Play ↗
         </a>
         <a className="link" href="https://pawtrck.com/">
           {t('Website', 'Web sitesi')} ↗
@@ -156,7 +160,7 @@ function Pawtrck({ t }: Props) {
       <div className="numbers">
         <div>
           <strong>{t('4', '4 ay')}</strong>
-          {t('Months to launch', 'Fikirden ilk sürüme')}
+          {t('Months to iOS launch', 'İlk iOS sürümüne kadar')}
         </div>
         <div>
           <strong>14</strong>
@@ -168,7 +172,7 @@ function Pawtrck({ t }: Props) {
         </div>
         <div>
           <strong>6</strong>
-          {t('Updates through 1.1.4', 'Güncelleme (1.1.4 dâhil)')}
+          {t('iOS updates through 1.1.4', 'iOS güncellemesi (1.1.4 dâhil)')}
         </div>
       </div>
       <div className="story">
@@ -193,8 +197,8 @@ function Pawtrck({ t }: Props) {
           <h2>{t('One hand on the leash', 'Bir elde tasma')}</h2>
           <p>
             {t(
-              'On a walk, checking the distance shouldn’t mean unlocking a phone and finding the app again. In version 1.1.0, I added a Live Activity for walk tracking.',
-              'Bir elinde tasma varken ne kadar yürüdüğünü görmek için telefonun kilidini açıp uygulamayı bulmak zor. 1.1.0 sürümünde yürüyüş takibine Canlı Etkinlik desteği ekledim.',
+              'On a walk, checking the distance shouldn’t mean unlocking a phone and finding the app again. In version 1.1.0 for iOS, I added a Live Activity for walk tracking.',
+              'Bir elinde tasma varken ne kadar yürüdüğünü görmek için telefonun kilidini açıp uygulamayı bulmak zor. iOS için 1.1.0 sürümünde yürüyüş takibine Canlı Etkinlik desteği ekledim.',
             )}
           </p>
           <p>
@@ -253,8 +257,8 @@ function Pawtrck({ t }: Props) {
         <div>
           <p>
             {t(
-              'The first version went live on June 29, 2026. By version 1.1.4, I’d shipped six updates. I expanded language support to 14 languages, introduced multiple dog profiles for Plus subscribers and made it easier to log meals and symptoms.',
-              'İlk sürüm 29 Haziran 2026’da yayımlandı. 1.1.4 dâhil toplam altı güncelleme yayımladım. Desteklenen dil sayısını 14’e çıkardım, Plus abonelerine birden fazla köpek profili ekleme olanağı sundum ve öğünlerle belirtilerin kaydını kolaylaştırdım.',
+              'I launched pawtrck on the App Store on June 29, 2026, then brought it to Android on Google Play. Across six iOS updates through version 1.1.4, I expanded support to 14 languages, added multiple dog profiles for Plus subscribers and made it easier to log meals and symptoms.',
+              'pawtrck’i 29 Haziran 2026’da App Store’da yayımladım. Daha sonra Android sürümünü Google Play’de kullanıma sundum. iOS’ta 1.1.4 dâhil altı güncellemeyle desteklenen dil sayısını 14’e çıkardım, Plus abonelerine birden fazla köpek profili ekleme olanağı sundum ve öğünlerle belirtilerin kaydını kolaylaştırdım.',
             )}
           </p>
           <p>
@@ -265,8 +269,8 @@ function Pawtrck({ t }: Props) {
           </p>
           <p>
             {t(
-              'People who adopt a dog may not know its birth date. In version 1.1.3, I gave them the option to enter an age range.',
-              'Sahiplendiğin köpeğin doğum tarihini bilmeyebilirsin. 1.1.3 sürümünde bu durum için yaş aralığı girme seçeneği ekledim.',
+              'People who adopt a dog may not know its birth date. In version 1.1.3 for iOS, I gave them the option to enter an age range.',
+              'Sahiplendiğin köpeğin doğum tarihini bilmeyebilirsin. Bu yüzden iOS uygulamasının 1.1.3 sürümünde yaş aralığı girme seçeneği ekledim.',
             )}
           </p>
           <div className="examples">
@@ -301,6 +305,10 @@ function Pawtrck({ t }: Props) {
               href="https://apps.apple.com/us/app/pawtrck-dog-care-gps-walks/id6769860025"
             >
               {t('Version history on the App Store', 'App Store sürüm geçmişi')}{' '}
+              ↗
+            </a>
+            <a className="link" href={googlePlay}>
+              {t('Android app on Google Play', 'Google Play’de Android sürümü')}{' '}
               ↗
             </a>
           </div>

@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { RecipeDemo, PhaidDemo } from './Studies'
+import { Recipes, Phaid, Archive } from './Studies'
 import { Showcase, Films } from './Showcase'
 import './App.css'
 import './Details.css'
@@ -91,60 +91,6 @@ function Home({ t }: Props) {
         <a href="#screens">{t('See all eight screens', '8 ekranı incele')} →</a>
         <a href="https://apps.apple.com/app/id6769860025">App Store ↗</a>
       </section>
-      <section id="work">
-        <div className="divider">
-          <h2>{t('Design studies', 'Tasarım çalışmaları')}</h2>
-        </div>
-        <div className="grid">
-          <article className="card">
-            <div className="study-cover" aria-hidden="true" inert>
-              <RecipeDemo t={t} />
-            </div>
-            <div className="kicker">
-              {t('Interactive concept', 'Etkileşimli konsept')}
-            </div>
-            <h3>ReadyRecipes</h3>
-            <p>
-              {t(
-                'Turn a recipe into a shopping list that skips the ingredients already in your kitchen.',
-                'Tarifteki malzemelerden evde olanları işaretle, eksikleri alışveriş listene ekle.',
-              )}
-            </p>
-            <a
-              className="link"
-              aria-label={t(
-                'View ReadyRecipes',
-                'ReadyRecipes projesini incele',
-              )}
-              href="#recipes"
-            >
-              {t('Try the prototype', 'Prototipi dene')} ↗
-            </a>
-          </article>
-          <article className="card">
-            <div className="study-cover" aria-hidden="true" inert>
-              <PhaidDemo t={t} />
-            </div>
-            <div className="kicker">
-              {t('Interactive concept', 'Etkileşimli konsept')}
-            </div>
-            <h3>PHAID</h3>
-            <p>
-              {t(
-                'I designed separate paths for people seeking free health support, volunteers offering help and donors funding care.',
-                'Ücretsiz sağlık desteği arayanlar, gönüllüler ve bağışçılar için ayrı kullanıcı akışları oluşturdum.',
-              )}
-            </p>
-            <a
-              className="link"
-              aria-label={t('View PHAID', 'PHAID projesini incele')}
-              href="#phaid"
-            >
-              {t('Try the prototype', 'Prototipi dene')} ↗
-            </a>
-          </article>
-        </div>
-      </section>
       <article className="game-note">
         <div className="art game">
           <svg viewBox="0 0 260 190" aria-hidden="true">
@@ -195,6 +141,7 @@ function Home({ t }: Props) {
           </p>
         </div>
       </section>
+      <Archive t={t} />
     </div>
   )
 }
@@ -384,174 +331,12 @@ function Pawtrck({ t }: Props) {
           </div>
         </div>
       </div>
-      <a className="back" href="#work">
-        ← {t('More projects', 'Diğer projeler')}
+      <a className="back" href="#home">
+        ← {t('Home', 'Ana sayfa')}
       </a>
     </section>
   )
 }
-function Recipes({ t }: Props) {
-  return (
-    <section className="case" id="recipes">
-      <a className="back" href="#work">
-        ← {t('Projects', 'Projeler')}
-      </a>
-      <h1>ReadyRecipes</h1>
-      <p className="lead">
-        {t(
-          'A cooking concept for beginners. Try the shopping list with a recipe for two.',
-          'Yemek yapmaya yeni başlayanlar için bir tasarım çalışması. İki kişilik bir tarifle alışveriş listesini deneyebilirsin.',
-        )}
-      </p>
-
-      <RecipeDemo t={t} />
-      <details>
-        <summary>
-          {t(
-            'Original mobile and web prototypes',
-            'İlk mobil ve web prototipleri',
-          )}
-        </summary>
-        <div className="gallery">
-          <a href="/assets/readyrecipes-home.avif">
-            <img
-              loading="lazy"
-              src="/assets/readyrecipes-home.avif"
-              width={402}
-              height={801}
-              alt={t('Home', 'Ana sayfa')}
-            />
-          </a>
-          <a href="/assets/readyrecipes-menu.avif">
-            <img
-              loading="lazy"
-              src="/assets/readyrecipes-menu.avif"
-              width={417}
-              height={805}
-              alt={t('Menu', 'Menü')}
-            />
-          </a>
-          <a href="/assets/readyrecipes-screen-recipe.png">
-            <img
-              loading="lazy"
-              src="/assets/readyrecipes-screen-recipe.png"
-              width={347}
-              height={707}
-              alt={t('Recipe details', 'Tarif detayları')}
-            />
-          </a>
-        </div>
-        <div className="concept">
-          <div>
-            <h2>
-              {t(
-                'From choosing a dish to cooking it',
-                'Tarif seçiminden mutfağa',
-              )}
-            </h2>
-            <p>
-              {t(
-                'I mapped out what a first-time cook needs at each step. The same recipe connects the ingredients they can order with the instructions they’ll follow in the kitchen. I prototyped the flow for mobile and desktop.',
-                'İlk kez yemek yapan birinin her adımda neye ihtiyaç duyacağını çıkardım. Malzeme siparişini ve mutfakta izlenecek adımları aynı tarife bağladım. Akışı hem mobil hem masaüstü için prototipledim.',
-              )}
-            </p>
-          </div>
-          <a href="/assets/readyrecipes-web-home.png">
-            <img
-              loading="lazy"
-              src="/assets/readyrecipes-web-home.png"
-              width={507}
-              height={945}
-              alt="readyrecipes web"
-            />
-          </a>
-        </div>
-      </details>
-      <a className="back" href="#work">
-        ← {t('Projects', 'Projeler')}
-      </a>
-    </section>
-  )
-}
-function Phaid({ t }: Props) {
-  return (
-    <section className="case" id="phaid">
-      <a className="back" href="#work">
-        ← {t('Projects', 'Projeler')}
-      </a>
-      <h1>PHAID</h1>
-      <p className="lead">
-        {t(
-          'I explored how people looking for free health support, volunteers and donors could use the same service. I mapped their journeys separately and tested the flows in prototypes for mobile and web.',
-          'Ücretsiz sağlık desteği arayanların, gönüllülerin ve bağışçıların aynı hizmeti nasıl kullanabileceğini araştırdım. Her grubun yolculuğunu ayrı ayrı tasarlayıp akışları mobil ve web prototiplerinde test ettim.',
-        )}
-      </p>
-
-      <PhaidDemo t={t} />
-      <details>
-        <summary>
-          {t(
-            'Original mobile and web prototypes',
-            'İlk mobil ve web prototipleri',
-          )}
-        </summary>
-        <div className="gallery">
-          <a href="/assets/phaid-login.avif">
-            <img
-              loading="lazy"
-              src="/assets/phaid-login.avif"
-              width={391}
-              height={815}
-              alt={t('Sign in', 'Giriş')}
-            />
-          </a>
-          <a href="/assets/phaid-home.avif">
-            <img
-              loading="lazy"
-              src="/assets/phaid-home.avif"
-              width={394}
-              height={815}
-              alt={t('Home', 'Ana sayfa')}
-            />
-          </a>
-          <a href="/assets/phaid-screen-help.png">
-            <img
-              loading="lazy"
-              src="/assets/phaid-screen-help.png"
-              width={294}
-              height={651}
-              alt={t('Get help', 'Destek al')}
-            />
-          </a>
-        </div>
-        <div className="concept">
-          <div>
-            <h2>{t('Three reasons to visit', 'Üç farklı ihtiyaç')}</h2>
-            <p>
-              {t(
-                'Someone looking for care needs a different entry point from someone offering time or money. I used wireframes and usability tests to explore how to separate these choices on mobile and desktop.',
-                'Destek arayan birinin, gönüllü olmak veya bağış yapmak isteyen birinden farklı bir başlangıç noktasına ihtiyacı var. Mobilde ve masaüstünde bu seçenekleri nasıl ayıracağımı taslak ekranlar ve kullanılabilirlik testleriyle araştırdım.',
-              )}
-            </p>
-          </div>
-          <a href="/assets/phaid-web-home.png">
-            <img
-              loading="lazy"
-              src="/assets/phaid-web-home.png"
-              width={374}
-              height={235}
-              alt="phaid web"
-            />
-          </a>
-        </div>
-      </details>
-      <a className="back" href="#work">
-        ← {t('Projects', 'Projeler')}
-      </a>
-    </section>
-  )
-}
-
 export default function App() {
   const [locale, setLocale] = useState<Locale>(savedLocale)
   const [menu, setMenu] = useState(false)
@@ -626,7 +411,7 @@ export default function App() {
             onClick={() => setMenu(false)}
           >
             <a href="#pawtrck">pawtrck</a>
-            <a href="#work">{t('Work', 'Projeler')}</a>
+
             <a href="#about">{t('About', 'Hakkımda')}</a>
             <a href="#contact">{t('Contact', 'İletişim')}</a>
           </div>

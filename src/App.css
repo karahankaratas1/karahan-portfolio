@@ -653,6 +653,7 @@ p {
   line-height: 1.65;
 }
 main:focus,
+.folio:focus,
 .case:focus,
 section:focus {
   outline: none;

@@ -79,39 +79,6 @@ figcaption span {
   font-size: 12px;
   padding-left: 2px;
 }
-.grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 32px;
-}
-.card {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-.card .art {
-  width: 100%;
-  aspect-ratio: 1.85;
-}
-.card .art img {
-  width: 37%;
-  left: 13%;
-}
-.card .art img + img {
-  left: 51%;
-}
-.card p {
-  font-size: 16px;
-  max-width: 46ch;
-}
-.card a {
-  margin-top: auto;
-}
-.card a:after {
-  content: '';
-  position: absolute;
-  inset: 0;
-}
 .game-note {
   display: flex;
   align-items: center;
@@ -135,8 +102,7 @@ figcaption span {
   color: var(--sub);
 }
 .about p,
-.story p,
-.demo-copy p {
+.story p {
   font-size: 17px;
 }
 .contact .proof a:hover,
@@ -302,143 +268,6 @@ figcaption {
 figcaption span {
   font-size: 13px;
 }
-.demo {
-  margin: 45px 0;
-  border-radius: 24px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(310px, 395px);
-  gap: 8%;
-  align-items: center;
-  padding: 6%;
-}
-.food {
-  background: #f7e6d2;
-  --cta: #a43220;
-}
-.aid {
-  background: #d8efea;
-  --cta: #10565a;
-}
-.demo-copy h2 {
-  margin: 15px 0;
-}
-.demo-copy p {
-  color: #414044;
-}
-.sample {
-  background: #fff;
-  border-radius: 24px;
-  box-shadow: 0 16px 44px #3d2a1712;
-  overflow: hidden;
-  font-size: 15px;
-}
-.sample-body {
-  padding: 24px;
-}
-.food-head {
-  position: relative;
-  isolation: isolate;
-  background: #862e20;
-  color: white;
-  padding: 22px;
-  overflow: hidden;
-}
-.food-head h3 {
-  max-width: 63%;
-  margin: 18px 0;
-  font-size: 26px;
-  font-family: Georgia, serif;
-  font-weight: 400;
-  line-height: 1.12;
-  letter-spacing: -0.02em;
-}
-.food-head span {
-  font-size: 13px;
-  font-weight: 600;
-}
-.food-head svg {
-  position: absolute;
-  width: 47%;
-  right: -9%;
-  top: 19%;
-  z-index: -1;
-}
-.sample h4 {
-  margin: 0 0 10px;
-  font-size: 17px;
-  letter-spacing: -0.025em;
-}
-.item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  border-top: 1px solid #eee;
-  padding: 11px 0;
-  font-size: 14px;
-}
-label.item,
-.item input {
-  cursor: pointer;
-}
-.item input {
-  width: 19px;
-  height: 19px;
-  accent-color: var(--cta);
-  margin: 0;
-}
-.sample button {
-  padding: 12px 16px;
-  width: 100%;
-  border-radius: 12px;
-  background: var(--cta);
-  font-weight: 600;
-  color: white;
-  margin-top: 15px;
-}
-.sample button:hover {
-  filter: brightness(1.15);
-}
-.aid strong {
-  color: var(--cta);
-  font-size: 19px;
-}
-.aid h3 {
-  margin: 24px 0 12px;
-}
-.aid button {
-  display: flex;
-  justify-content: space-between;
-  background: #fff;
-  color: var(--cta);
-  border: 1px solid #bed5cf;
-  margin-top: 9px;
-}
-.aid button[aria-pressed='true'] {
-  background: var(--cta);
-  color: white;
-}
-.step {
-  margin-top: 20px;
-  background: #eff7f5;
-  padding: 18px;
-  border-radius: 14px;
-}
-.step h4 {
-  margin: 6px 0;
-}
-.step p {
-  font-size: 14px;
-}
-details {
-  margin-bottom: 32px;
-  border-block: 1px solid var(--line);
-}
-summary {
-  padding: 21px 0;
-  cursor: pointer;
-  font-size: 18px;
-  font-weight: 600;
-}
 @media (max-width: 910px) {
   .nav-items {
     gap: 16px;
@@ -453,10 +282,6 @@ summary {
   .featured-note {
     gap: 22px;
     font-size: 14px;
-  }
-  .demo {
-    gap: 5%;
-    padding: 4%;
   }
 }
 @media (max-width: 730px) {
@@ -520,14 +345,6 @@ summary {
     grid-column: 1/-1;
     font-size: 15px;
   }
-  .grid,
-  .demo {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 34px;
-  }
-  .grid {
-    gap: 40px;
-  }
   .game-note {
     gap: 16px;
     position: relative;
@@ -569,7 +386,7 @@ summary {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     row-gap: 22px;
   }
-  figure:first-child {
+  .films figure:first-child {
     grid-column: 1/-1;
     max-width: 310px;
     justify-self: center;
@@ -590,29 +407,6 @@ summary {
   .switcher button {
     font-size: 13px;
     padding: 10px 12px;
-  }
-  .demo {
-    padding: 24px 14px;
-    margin: 28px 0;
-    gap: 20px;
-  }
-  .demo-copy {
-    padding: 0 6px;
-  }
-  .sample {
-    max-width: 400px;
-    width: 100%;
-    justify-self: center;
-  }
-  .sample-body,
-  .food-head {
-    padding: 17px;
-  }
-  .food-head h3 {
-    font-size: 22px;
-  }
-  .food-head svg {
-    width: 43%;
   }
 }
 @media (max-width: 370px) {
@@ -643,96 +437,5 @@ summary {
       opacity: 1;
       transform: none;
     }
-  }
-}
-
-.study-cover {
-  width: 100%;
-  position: relative;
-  container-type: inline-size;
-  overflow: hidden;
-  aspect-ratio: 1.85;
-  border-radius: 18px;
-  margin-bottom: 22px;
-}
-.study-cover .demo {
-  display: block;
-  position: absolute;
-  inset: 0;
-  margin: 0;
-  padding: 0;
-  border-radius: 0;
-}
-.study-cover .demo-copy {
-  display: none;
-}
-.study-cover .sample {
-  width: 365px;
-  max-width: none;
-  position: absolute;
-  top: 15%;
-  left: 50%;
-  transform-origin: top center;
-  translate: -50% 0;
-  zoom: 1;
-  rotate: -5deg;
-  box-shadow: 0 12px 32px #48150020;
-  transition: translate 0.32s ease;
-}
-.study-cover .aid .sample {
-  rotate: 5deg;
-}
-.study-cover .sample h3 {
-  margin: 16px 0;
-  font-size: 25px;
-}
-.study-cover .sample-body {
-  padding: 23px;
-}
-.study-cover .food-head {
-  padding: 23px;
-}
-.study-cover .food-head svg {
-  width: 45%;
-}
-.card:hover .sample {
-  translate: -50% -2%;
-}
-@supports (width: 1cqw) {
-  .study-cover .sample {
-    width: 69cqw;
-    border-radius: 4.5cqw;
-  }
-  .study-cover .sample h3 {
-    font-size: 5cqw;
-    margin: 3.5cqw 0;
-  }
-  .study-cover .sample-body,
-  .study-cover .food-head {
-    padding: 4cqw;
-  }
-  .study-cover .sample h4,
-  .study-cover .sample strong {
-    font-size: 3.3cqw;
-    margin: 0 0 2cqw;
-  }
-  .study-cover .sample span {
-    font-size: 2.5cqw;
-  }
-  .study-cover .sample button,
-  .study-cover .item {
-    margin-top: 1cqw;
-    font-size: 2.8cqw;
-    padding: 2cqw;
-    border-radius: 2cqw;
-  }
-  .study-cover .sample input {
-    width: 3cqw;
-    height: 3cqw;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .study-cover .sample {
-    transition: none;
   }
 }

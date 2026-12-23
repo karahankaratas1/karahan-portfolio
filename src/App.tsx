@@ -1,3 +1,4 @@
+import { GameStudy } from './GameStudy'
 import { useState, useEffect } from 'react'
 import { Recipes, Phaid, Archive } from './Studies'
 import { Showcase, Films } from './Showcase'
@@ -111,78 +112,6 @@ function Home({ t }: Props) {
       </section>
       <Archive t={t} />
     </div>
-  )
-}
-function GameStudy({ t }: Props) {
-  const [size, setSize] = useState(72)
-  return (
-    <section className="game-study" id="game" aria-labelledby="game-heading">
-      <div className="game-copy">
-        <div className="kicker">
-          {t(
-            'In development · Godot & Blender',
-            'Geliştirme aşamasında · Godot ve Blender',
-          )}
-        </div>
-        <h2 id="game-heading">{t('An independent game', 'Bağımsız oyun')}</h2>
-        <p>
-          {t(
-            'I’m writing the story, designing the mechanics and making the visual decisions for a game in Godot. I use AI tools to help build 3D scenes in Blender and generate code. I play each build, track down bugs and test the fixes.',
-            'Godot’ta geliştirdiğim oyunun hikâyesini yazıyor, mekaniklerini tasarlıyor ve görsel kararlarını veriyorum. Blender’da 3B sahneler hazırlarken ve kod üretirken yapay zekâdan destek alıyorum. Her sürümü oynayıp hataları tespit ediyor ve düzeltmeleri test ediyorum.',
-          )}
-        </p>
-        <h3>{t('From a sign to a stamp', 'Tabeladan kasa damgasına')}</h3>
-        <p>
-          {t(
-            'I wanted players to recognise the same business on a shop sign and a small wooden crate. I used a simple wave on both. At 24 pixels, you can see how much of the shape survives.',
-            'Oyuncunun bir tabelayla küçük bir ahşap kasanın aynı işletmeye ait olduğunu fark etmesini istedim. İkisinde de aynı dalga işaretini kullandım. 24 piksele küçülttüğünde hangi detayların hâlâ seçildiğini görebilirsin.',
-          )}
-        </p>
-      </div>
-      <figure className="signs">
-        <div
-          className="sign-grid"
-          role="img"
-          aria-label={t(
-            'Three in-game symbols at ' +
-              size +
-              ' pixels each. Waves, parallel lines and a crate.',
-            'Her biri ' +
-              size +
-              ' piksel genişliğinde üç oyun içi işaret. Dalgalar, paralel çizgiler ve kasa.',
-          )}
-        >
-          {[0, 1, 2].map((index) => (
-            <div key={index}>
-              <span style={{ width: size }}>
-                <img
-                  src="/assets/sign-study.png"
-                  alt=""
-                  width="360"
-                  height="100"
-                  style={{ left: -100 * index + '%' }}
-                />
-              </span>
-            </div>
-          ))}
-        </div>
-        <figcaption>
-          {t('In-game symbols', 'Oyun içi işaretler')}
-          <div role="group" aria-label={t('Symbol width', 'İşaret genişliği')}>
-            {[24, 72].map((width) => (
-              <button
-                key={width}
-                type="button"
-                aria-pressed={size === width}
-                onClick={() => setSize(width)}
-              >
-                {width} px
-              </button>
-            ))}
-          </div>
-        </figcaption>
-      </figure>
-    </section>
   )
 }
 function Pawtrck({ t }: Props) {

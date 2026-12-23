@@ -379,7 +379,7 @@ export default function App() {
         <a className="brand" href="#home" onClick={() => setMenu(false)}>
           <img
             className="mark"
-            src="/favicon.svg"
+            src="/favicon.svg?v=3"
             width="40"
             height="40"
             alt=""

@@ -106,13 +106,11 @@
 }
 .game-glimpse img {
   position: absolute;
-  width: 94%;
+  width: 88%;
   height: auto;
   top: 50%;
-  left: 26%;
-  clip-path: inset(33.34% 0);
-  transform: translateY(-50%) scale(1.02);
-  filter: blur(1.3px);
+  left: 29%;
+  transform: translateY(-50%);
   transition:
     transform 0.78s var(--ease),
     opacity 0.46s ease;
@@ -122,10 +120,10 @@
   background:
     linear-gradient(
       90deg,
-      #101c26 1%,
-      #101c26ee 25%,
-      #101c2680 52%,
-      #101c2606 80%
+      #101c26 29%,
+      #101c26aa 46%,
+      #101c2626 64%,
+      transparent 80%
     ),
     linear-gradient(0deg, #101c26a8, transparent 40%, #101c2633);
 }
@@ -194,7 +192,7 @@
     color: var(--panel);
   }
   .game-project[data-open='false'] .game-cover:hover img {
-    transform: translateY(-50%) scale(1.055);
+    transform: translateY(-50%) scale(1.025);
   }
 }
 .game-reveal {
@@ -247,7 +245,7 @@
   position: absolute;
   left: 0;
   width: 100%;
-  height: 300%;
+  height: auto;
   opacity: 0;
   transition: opacity 0.32s ease;
 }
@@ -358,15 +356,21 @@
     padding-bottom: 25px;
   }
   .game-glimpse img {
-    width: 164%;
-    left: -4%;
-    top: 25%;
-    filter: blur(1.3px);
+    width: 150%;
+    left: 0;
+    top: 29%;
+    mask-image: linear-gradient(black 72%, transparent 100%);
   }
   .game-glimpse::after {
     background:
-      linear-gradient(90deg, #101c26df 0, #101c2633 85%),
-      linear-gradient(0deg, #101c26 4%, #101c26cc 47%, #101c261a 96%);
+      linear-gradient(90deg, #101c26ed 0, #101c2680 50%, transparent 81%),
+      linear-gradient(
+        0deg,
+        #101c26 4%,
+        #101c26cc 47%,
+        transparent 70%,
+        #101c2677 94%
+      );
   }
   .game-project .kicker {
     font-size: 9.5px;
@@ -412,6 +416,14 @@
     min-height: 50px;
     font-size: 14px;
     font-weight: 600;
+  }
+}
+@media (max-width: 480px) {
+  .game-glimpse img {
+    width: 160%;
+  }
+  .game-cover h2 {
+    max-width: 78%;
   }
 }
 @media (max-width: 420px) {

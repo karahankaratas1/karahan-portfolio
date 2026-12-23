@@ -9,8 +9,14 @@ export function GameStudy({ t }: Props) {
   const toggle = useRef<HTMLButtonElement>(null)
   const cover = useRef<HTMLDivElement>(null)
   const interior = useRef<HTMLDivElement>(null)
-  // The image sheet stores lighting, depth and motion in that order.
-  const rows = [1, 0, 2]
+  const depth = '/assets/depth-1216.webp'
+  // Only the first and last rows of the original sheet are still needed.
+  const sheet = '/assets/scene-sheet.webp'
+  const images = [
+    { src: depth, width: 1216, height: 684, top: '0%' },
+    { src: sheet, width: 960, height: 1620, top: '0%' },
+    { src: sheet, width: 960, height: 1620, top: '-200%' },
+  ]
   const shots = [
     [
       t('Depth', 'Derinlik'),
@@ -82,12 +88,7 @@ export function GameStudy({ t }: Props) {
       <div className="game-project" data-open={open}>
         <div className="game-cover" ref={cover}>
           <div className="game-glimpse" aria-hidden="true">
-            <img
-              src="/assets/scene-sheet.webp"
-              width="960"
-              height="1620"
-              alt=""
-            />
+            <img src={depth} width="1216" height="684" alt="" />
           </div>
           <div className="kicker">
             {t(
@@ -142,10 +143,10 @@ export function GameStudy({ t }: Props) {
                       aria-hidden={i !== scene}
                       alt={shot[1]}
                       className={i === scene ? 'current' : ''}
-                      width="960"
-                      height="1620"
-                      src="/assets/scene-sheet.webp"
-                      style={{ top: -100 * rows[i] + '%' }}
+                      width={images[i].width}
+                      height={images[i].height}
+                      src={images[i].src}
+                      style={{ top: images[i].top }}
                     />
                   ))}
                 </div>
